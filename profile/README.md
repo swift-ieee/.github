@@ -1,6 +1,6 @@
 # Swift IEEE
 
-Swift implementations of IEEE (Institute of Electrical and Electronics Engineers) specifications — a per-authority organization of [swift-standards](https://github.com/swift-standards), Layer 2 of the [Swift Institute](https://github.com/swift-institute) ecosystem.
+Swift implementations of IEEE (Institute of Electrical and Electronics Engineers) specifications — a per-authority organization of [swift-standards](https://github.com/swift-standards), Layer 3 of the [Swift Institute](https://github.com/swift-institute) ecosystem.
 
 ## What this is
 
