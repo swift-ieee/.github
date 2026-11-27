@@ -3,3 +3,4 @@
 description: "Organization-level community-health defaults for swift-ieee."
 readme:
   family: G
+layer: standards
